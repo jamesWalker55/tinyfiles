@@ -25,3 +25,6 @@ dist-ssr
 
 # Sublime Text projects
 *.sublime-workspace
+
+# Auto-generated bindings
+src/bindings.ts
