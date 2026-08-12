@@ -4,4 +4,14 @@
       "path": ".",
     },
   ],
+  "settings": {
+    "LSP": {
+      "LSP-rust-analyzer": {
+        "enabled": true,
+      },
+      "LSP-typescript": {
+        "enabled": true,
+      },
+    },
+  },
 }
